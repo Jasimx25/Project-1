@@ -1,2 +1,3 @@
 # Project-1
 Data Science journey begun...
+Just putting this here for the future once I become a Data Scientist. Hopefully AI does not take my job because might have to go Terminator-mode and destroy Skynet.
